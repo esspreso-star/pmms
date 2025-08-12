@@ -1,0 +1,8 @@
+{
+  "short_name": "PMMS",
+  "name": "Project Management Mentoring System",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
